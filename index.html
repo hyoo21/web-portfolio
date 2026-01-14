@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Beranda - Cahyoo</title>
+    <link rel="stylesheet" href="static/dist/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-space-black text-space-text font-[Poppins] selection:bg-blue-400 selection:text-black cursor-default">
+    <div id="stars-container" class="fixed inset-0 pointer-events-none"></div>
+    <!-- Navbar -->
+    <nav class="bg-space-dark/80 backdrop-blur-sm fixed w-full z-50 border-b border-space-light">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-between items-center h-16">
+                <a href="#home" class="text-xl font-bold text-space-accent">Portfolio</a>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-space-text hover:text-space-accent transition duration-300">Homepage</a>
+                    <a href="#about" class="text-space-text hover:text-space-accent transition duration-300">About Me</a>
+                    <a href="#skill" class="text-space-text hover:text-space-accent transition duration-300">Skills</a>
+                    <a href="#projects" class="text-space-text hover:text-space-accent transition duration-300">Project</a>
+                    <a href="#contact" class="text-space-text hover:text-space-accent transition duration-300">Contact</a>
+                </div>
+                <button class="md:hidden text-space-text hover:text-space-accent">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <div style="height:4rem"></div>
+
+    <!-- Home -->
+    <section id="home" class="space-bg min-h-screen flex items-center relative overflow-hidden">
+        <div class="container mx-auto px-4 py-20">
+            <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center md:items-start md:justify-between gap-16 md:gap-16 text-center md:text-left">
+                <div class="flex-1 md:flex md:flex-col md:items-start md:justify-center scroll-animate scroll-left">
+                    <h1 class="text-4xl md:text-6xl font-bold mb-4 text-space-text">Halo, Saya Cahyoo</h1>
+                    <p class="text-xl md:text-2xl text-space-accent mb-4">Web Developer | UI/UX Designer | Tech Enthusiast</p>
+                    <p class="text-lg md:text-xl text-space-text/80 mb-8">Bagi Saya, Teknologi adalah ruang tak terbatas untuk berkreasi. Saya percaya bahwa teknologi terbaik lahir dari keseimbangan antara fungsi dan estetika. Sebagai pengembang web, saya berfokus untuk membangun pengalaman digital yang bekerja dengan baik sekaligus memberikan kesan menyenangkan bagi para pengguna. Saya terus belajar, beradaptasi, dan mengembangkan diri agar setiap proyek punya nilai yang bermakna.</p>
+                </div>
+                <div class="flex justify-center md:justify-end scroll-animate scroll-right">
+                    <div class="profile-frame">
+                        <img src="static/images/hyo.jpg" alt="Cahyoo" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Me -->
+    <section id="about" class="space-bg min-h-screen flex items-center relative overflow-hidden">
+    <div class="container mx-auto px-4">
+        <h1 class="text-3xl font-bold text-center mb-12 text-space-text scroll-animate scroll-up">About Me</h1>
+        <p class="text-lg md:text-xl text-space-text/80 mb-8">
+            Saya orang yang suka mempelajari banyak hal,
+            terutama yang berhubungan dengan diri sendiri dan cara manusia berpikir. Kadang saya bisa serius, 
+            kadang juga santai, tergantung suasana dan siapa yang diajak bicara. Saya suka ngobrol panjang 
+            tentang hal-hal random, mulai dari psikologi, kehidupan, masa depan, sampai topik yang ringan tapi 
+            bermakna. Menurut saya, memahami diri sendiri itu sama pentingnya dengan memahami orang lain, 
+            karena dari situlah cara kita melihat dunia bisa berubah. Saya menghargai kejujuran, ketenangan, 
+            dan hubungan yang tulus. Meski kadang masih bingung dengan arah hidup, saya percaya setiap proses, 
+            sekecil apa pun, punya artinya sendiri.
+        </p>
+    </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skill" class="bg-space-black">
+    <div class="container mx-auto px-4">
+      <h1 class="text-3xl font-bold text-center mb-10 text-space-text scroll-animate scroll-up">Skills</h1>
+    </div>
+    </section>
+       <section class="py-8 bg-space-dark">
+        <div class="container mx-auto px-4">
+            <h3 class="text-2xl font-semibold text-center mb-10 text-space-accent border-b-2 border-space-accent inline-block pb-2 scroll-animate scroll-up">Soft Skills</h3>
+            <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Communication</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Teamwork</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Problem Solving</h4></div>                        
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Adaptability</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Critical Thinking</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Emotional Intelligence</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Work Ethic</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Patience</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Integrity</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Cultural Awareness</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Open Mindednes</h4></div>
+                <div class="card p-6 text-center soft-extra scroll-animate scroll-up" style="display:none"></i><i class="text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Accountability</h4></div>
+            </div>
+            <div class="flex justify-center mt-8">
+                <button id="show-more-soft" class="btn-primary animate-float scroll-animate scroll-up" onclick="showMore('soft')">Show More</button>
+            </div>
+        </div>
+       </section>
+    <section class="py-8 bg-space-dark">
+        <div class="container mx-auto px-4">           
+            <h3 class="text-2xl font-semibold text-center mb-10 text-space-accent border-b-2 border-space-accent inline-block pb-2 scroll-animate scroll-up">Hard Skills</h3>
+            <div id="skills-grid" class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="card p-6 text-center scroll-animate scroll-up"><i class="fa-brands fa-html5 text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">HTML &amp; CSS</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"><i class="fa-brands fa-js text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">JavaScript</h4></div>
+                <div class="card p-6 text-center scroll-animate scroll-up"><i class="fa-brands fa-css3-alt text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Tailwind CSS</h4></div>
+                <div class="card p-6 text-center hard-extra scroll-animate scroll-up" style="display:none"><i class="fa-solid fa-database text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">MySQL</h4></div>
+                <div class="card p-6 text-center hard-extra scroll-animate scroll-up" style="display:none"><i class="fa-brands fa-git-alt text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">GitHub</h4></div>
+                <div class="card p-6 text-center hard-extra scroll-animate scroll-up" style="display:none"><i class="fa-brands fa-python text-3xl mb-2 text-space-accent"></i><h4 class="text-lg font-semibold mb-2 text-space-accent">Python</h4></div>
+            </div>
+            <div class="flex justify-center mt-8">
+                <button id="show-more-hard" class="btn-primary animate-float scroll-animate scroll-up" onclick="showMore('hard')">Show More</button>
+            </div>
+        </div>
+    </section>
+    <script>
+    function showMore(type) {
+       const extras = document.querySelectorAll(`.${type}-extra`);
+       extras.forEach(el => el.style.display = 'block');
+
+       const btn = document.getElementById(`show-more-${type}`);
+       if (btn) btn.style.display = 'none';
+    }
+    </script>
+
+    <!-- Portfolio Projects -->
+    <section id="projects" class="py-20 bg-space-black">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-space-text scroll-animate scroll-up">Portofolio Project</h2>
+            <div id="projects-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"></div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-space-dark">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-8 text-space-text scroll-animate scroll-up">Contact</h2>
+            <div class="text-lg text-space-text/80 mb-4 scroll-animate scroll-up">
+                 <p>Email: <a href="https://mail.google.com/mail/?view=cm&fs=1&to=cahyokartiko79@gmail.com" target="_blank" class="text-space-accent underline">cahyokrtk21@gmail.com</a></p>
+                 <p>WhatsApp: <a href="https://wa.me/6285780601749" class="text-space-accent underline">+62 857-1749-8060</a></p>
+                 <p>Instagram: <a href="https://instagram.com/hyokrtk?igsh=dXpwcnRqM3JxNDRq" target="_blank" class="text-space-accent underline">@hyokrtk</a></p>
+                 <p>GitHub: <a href="https://github.com/hyoo21" target="_blank" class="text-space-accent underline">github.com/hyoo21</a></p>
+            </div>
+            <p class="text-space-text/60 mt-8 scroll-animate scroll-up">&copy; 2025 Cahyo Kartiko. All rights reserved.</p>
+        </div>
+    </section>
+    <script src="static/js/main.js"></script>
+    <script src="static/js/script.js"></script>
+</body>
+</html>
